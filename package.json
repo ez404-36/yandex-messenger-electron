@@ -1,0 +1,16 @@
+{
+  "name": "yandex-messenger-electron",
+  "version": "1.0.0",
+  "description": "Простое Electron приложение, которое открывает веб-сайт Яндекс Мессенджера",
+  "main": "index.js",
+  "scripts": {
+    "start": "electron .",
+    "create-desktop-entry-linux": "node create-desktop-entry-linux.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^41.1.0"
+  }
+}
