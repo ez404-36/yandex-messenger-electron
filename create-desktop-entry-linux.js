@@ -5,7 +5,7 @@ const path = require('path');
 const appDir = process.cwd();
 const homeDir = process.env.HOME;
 const desktopDir = path.join(homeDir, '.local', 'share', 'applications');
-const iconPath = path.join(appDir, 'assets', 'icon.png');
+const iconPath = path.join(appDir, 'assets', 'ym-icon.png');
 
 // Создаем необходимые директории
 fs.mkdirSync(desktopDir, { recursive: true });
